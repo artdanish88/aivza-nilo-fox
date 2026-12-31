@@ -2,7 +2,7 @@
 
 A little fox cub for **Claude animation** with Three.js, and the two messages that make a hero like him and put him into a new scene. You write no code, Claude does.
 
-Video: https://youtu.be/VIDEO_ID
+Video: https://youtu.be/jtdftqwJX4c
 
 | File | What it is |
 |---|---|
