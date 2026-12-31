@@ -1,0 +1,9 @@
+I want to make a small 3D cartoon with the same hero in every scene. First we make only the hero.
+
+Our hero is Nilo, a little fox cub in a soft 3D cartoon. He has a big round head, a small chubby body, short legs and a big fluffy tail. His fur is warm orange, his cheeks, belly and tail tip are cream, his paws are dark brown. He has huge shiny dark eyes, a tiny black nose and a small smile. He always wears a long teal scarf with one golden bell on it.
+
+Make him beautiful and lovable, like the hero of a warm bedtime cartoon film: very clear round shapes, big eyes with light in them, soft fur look, soft shading, good from the front and from the side. Nothing may float, poke through or look like loose balls stuck together.
+
+For the computer: make one file, hero.js, in your folder, with Three.js. It exports one function, createHero(), that gives back the hero as one THREE.Group (feet on the ground at y = 0, about 1 unit tall, looking towards +Z) together with simple handles to move him: head turn and tilt, look with the eyes, blink, open the mouth, happy, surprised, sad, ears, both arms (up, forward, wave), both legs (walk, sit), tail, scarf in the wind, squash and stretch, lie curled up. Write short notes at the top of hero.js that say how to use every handle, so that somebody who never saw it can animate him. The same handle values must always give the same pose. Bring no lights and no background in hero.js.
+
+Also give me one test page, test.html, with everything inside, that I can open with a double click. It shows him from the front, half from the side, from the side, from the back, surprised with arms up, and curled up asleep.
